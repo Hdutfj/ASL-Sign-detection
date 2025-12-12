@@ -1,0 +1,12 @@
+train: ./train
+val: ./valid
+
+nc: 26
+names: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+
+roboflow:
+  workspace: ali-umrso
+  project: american-sign-language-letters-gxpdm-g5gmd
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/ali-umrso/american-sign-language-letters-gxpdm-g5gmd/dataset/1

@@ -1,0 +1,13 @@
+opencv-python
+mediapipe
+numpy
+tensorflow
+scikit-learn
+pandas
+matplotlib
+speechrecognition
+pyttsx3
+flask
+torch
+torchvision
+PyYAML
